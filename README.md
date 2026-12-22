@@ -1,6 +1,6 @@
 # React Native Product Explorer Starter v1.2
 
-A minimal TypeScript + Expo + React Navigation project for the Mid-Level and Senior Product Explorer assignments.
+A minimal TypeScript + Expo + React Navigation project for the Product Explorer assignments.
 
 ## Included
 - Expo SDK 57, React Native 0.86.3, React 19.2.3
