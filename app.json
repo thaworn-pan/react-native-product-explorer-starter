@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Product Explorer Starter",
+    "slug": "product-explorer-starter",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.productexplorerstarter"
+    }
+  }
+}
